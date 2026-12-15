@@ -116,10 +116,6 @@ PlatformIO, two environments: `esp32s3` over USB and `esp32s3_ota` over Wi-Fi.
 - If an upload finishes in a couple of seconds with no "Compiling" lines,
   nothing was rebuilt. Run `pio run -e esp32s3_ota -t clean`, then upload again.
 
-## Team
-
-A student team project. Teammate names are left out for now, pending the team's
-agreement on being credited.
 
 ## Credits
 
