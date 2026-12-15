@@ -4,7 +4,7 @@ An 18-servo hexapod built on the open-source Phoenix firmware, ported from an
 Arduino Nano with a PS2 controller to an ESP32-S3 with a browser control page
 over Wi-Fi.
 
-![The hexapod](docs/videos/hero.jpg)
+![The hexapod](docs/videos/hero.JPG)
 <!-- Drop your best front photo at docs/images/hero.jpg -->
 
 ## Overview
