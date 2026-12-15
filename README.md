@@ -94,31 +94,16 @@ current on the servo rail, and a leg supervisor halts the walk on a sudden joint
 jump or near a joint limit. It is experimental and has not had the same testing
 on the robot as the standard gaits.
 
-## Media
-
-### Photos
-
-| | |
-| --- | --- |
-| ![Front](docs/images/front.jpg) | ![Side](docs/images/side.jpg) |
-
-![Top view](docs/images/top.jpg)
-<!-- Add docs/images/front.jpg, side.jpg and top.jpg -->
 
 ### Walking
 
 ![Walking](docs/videos/walk.gif)
 
-[Full clip: walking](docs/videos/walk.mp4)
-<!-- Add docs/videos/walk.gif (short loop) and docs/videos/walk.mp4.
-     This clip shows walking with the standard gaits. -->
 
 ### Wave hi
 
 ![Wave hi](docs/videos/wave-hi.gif)
 
-[Full clip: wave hi](docs/videos/wave-hi.mp4)
-<!-- Add docs/videos/wave-hi.gif and docs/videos/wave-hi.mp4 -->
 
 ## Building and flashing
 
