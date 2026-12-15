@@ -102,7 +102,7 @@ on the robot as the standard gaits.
 
 ### Wave hi
 
-![Wave hi](docs/videos/wave-hi.gif)
+![Wave hi](docs/videos/hi.gif)
 
 
 ## Building and flashing
