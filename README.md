@@ -97,12 +97,12 @@ on the robot as the standard gaits.
 
 ### Walking
 
-![Walking](docs/videos/walk.gif)
+![Walking](docs/videos/walk.GIF)
 
 
 ### Wave hi
 
-![Wave hi](docs/videos/hi.gif)
+![Wave hi](docs/videos/hi.GIF)
 
 
 ## Building and flashing
